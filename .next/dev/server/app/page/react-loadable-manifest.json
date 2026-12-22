@@ -1,0 +1,9 @@
+{
+  "[project]/components/QrScanner.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/QrScanner.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/1nr0_html5-qrcode_esm_index_0dds2s6.js",
+      "static/chunks/components_QrScanner_tsx_17e5dzd._.js"
+    ]
+  }
+}

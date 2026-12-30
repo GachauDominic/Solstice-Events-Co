@@ -28,3 +28,7 @@ jobs:
           languages: javascript-typescript
       - name: Analyze
         uses: github/codeql-action/analyze@v3
+        with:
+          # This repository has code scanning disabled, so analyze without
+          # uploading SARIF results (the upload fails when the feature is off).
+          upload: false
